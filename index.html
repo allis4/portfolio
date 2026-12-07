@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ishwar Ashutosh Sonwani — UI/UX &amp; Product Designer</title>
+  <meta
+    name="description"
+    content="Portfolio of Ishwar Ashutosh Sonwani — UI/UX & Product Designer, Front-End Developer & Vibe Coder. Explore my journey, UX strategy, interactive prototypes, and product case studies."
+  />
+  <meta name="theme-color" content="#0c0c0c" />
+
+  <!-- Editorial, Display & Geometric Typefaces -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Kanit:wght@300;400;500;700;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="./styles/atelier.css" />
+</head>
+<body>
+  <!-- Ambient Atelier Surface & Cursor Glow (visible below hero) -->
+  <div class="atelier-bg" aria-hidden="true">
+    <div class="atelier-grid"></div>
+    <div class="atelier-spotlight" id="cursor-spotlight"></div>
+    <div class="atelier-orb atelier-orb--warm"></div>
+    <div class="atelier-orb atelier-orb--cool"></div>
+  </div>
+
+  <!-- Skip Link for Keyboard Accessibility -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Sticky Floating Pill Bar (appears after scrolling past hero) -->
+  <header class="topbar topbar--floating" id="topbar" aria-hidden="true">
+    <div class="topbar__inner">
+      <a href="#top" class="brand" aria-label="Home">
+        <span class="brand__monogram" id="brand-monogram">IAS</span>
+        <span class="brand__meta">
+          <span class="brand__name" id="brand-name">Ishwar Ashutosh Sonwani</span>
+          <span class="brand__role">UI/UX &amp; Product Designer</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Floating navigation">
+        <a href="#experience" class="nav__link">Experience</a>
+        <a href="#work" class="nav__link">Case Studies</a>
+        <a href="#process" class="nav__link">Process</a>
+        <a href="#about" class="nav__link">About</a>
+      </nav>
+
+      <div class="topbar__actions">
+        <a href="#top" class="btn btn--sm btn--ghost go-top-btn" id="go-to-top-btn" aria-label="Go to top">
+          <span aria-hidden="true">↑</span>
+          <span>Go to Top</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ==================== MONUMENTAL 3D PRODUCT DESIGN HERO ==================== -->
+    <section class="hero-jack" id="top" aria-label="Hero introduction">
+      <!-- Edge-to-Edge Uppercase Hero Navbar -->
+      <nav class="hero-nav" aria-label="Hero primary navigation">
+        <a href="#experience" class="hero-nav__link">EXPERIENCE</a>
+        <a href="#work" class="hero-nav__link">PROJECTS</a>
+        <a href="#about" class="hero-nav__link">ABOUT</a>
+      </nav>
+
+      <!-- Monumental Metallic Display Headline -->
+      <div class="hero-headline-wrap">
+        <h1 class="hero-metallic-title" id="hero-display-title">HI, I’M ASHUTOSH</h1>
+      </div>
+
+      <!-- Magnetic 3D Product Design Spatial Centerpiece -->
+      <div class="hero-centerpiece" id="hero-magnet-zone">
+        <button
+          type="button"
+          class="product-rig"
+          id="hero-rig"
+          aria-label="Interactive 3D product design workspace — click to toggle exploded layers"
+          aria-pressed="false"
+        >
+          <!-- Layer 0: Back Blueprint / Bezier Artboard Grid -->
+          <div class="rig-layer rig-layer--blueprint" aria-hidden="true">
+            <div class="bp-header">
+              <span class="bp-tag">CANVAS // 1440×900</span>
+              <span class="bp-tag">8PX TOKEN GRID</span>
+            </div>
+            <svg class="bp-bezier" viewBox="0 0 420 220" fill="none">
+              <path
+                d="M40 172 C 118 172, 134 48, 214 76 C 292 102, 314 38, 382 44"
+                stroke="rgba(187,204,215,0.45)"
+                stroke-width="1.6"
+                stroke-dasharray="5 5"
+              />
+              <line x1="40" y1="172" x2="118" y2="172" stroke="rgba(182,0,168,0.65)" stroke-width="1.2" />
+              <line x1="214" y1="76" x2="292" y2="102" stroke="rgba(124,140,255,0.65)" stroke-width="1.2" />
+              <circle cx="40" cy="172" r="4.5" fill="#0C0C0C" stroke="#D7E2EA" stroke-width="1.8" />
+              <circle cx="118" cy="172" r="3.5" fill="#B600A8" />
+              <circle cx="214" cy="76" r="4.5" fill="#0C0C0C" stroke="#7c8cff" stroke-width="1.8" />
+              <circle cx="292" cy="102" r="3.5" fill="#7c8cff" />
+              <circle cx="382" cy="44" r="4.5" fill="#0C0C0C" stroke="#5eead4" stroke-width="1.8" />
+            </svg>
+            <div class="bp-guides">
+              <span>W 560</span>
+              <span>R 22</span>
+              <span>FIGMA → CODE</span>
+            </div>
+          </div>
+
+          <!-- Layer 1: Primary Product Atelier Dashboard Slab -->
+          <div class="rig-layer rig-layer--device" aria-hidden="true">
+            <div class="rig-device__glow"></div>
+            <div class="rig-device__topbar">
+              <div class="rig-dots"><span></span><span></span><span></span></div>
+              <span class="rig-url">atelier.workspace / product-systems</span>
+              <span class="rig-chip rig-chip--live">SHIPPED · 2026</span>
+            </div>
+
+            <div class="rig-dash">
+              <!-- Compact Workspace Sidebar -->
+              <aside class="rig-dash__nav">
+                <span class="rig-dash__brand">ATELIER OS</span>
+                <div class="rig-dash__menu">
+                  <span class="is-active">Overview</span>
+                  <span>Case Studies</span>
+                  <span>UI Systems</span>
+                  <span>Prototypes</span>
+                </div>
+                <div class="rig-dash__sync">
+                  <span class="rig-sync-dot"></span>
+                  <span>Tokens Synced</span>
+                </div>
+              </aside>
+
+              <!-- Main Product Metrics & Velocity Canvas -->
+              <div class="rig-dash__main">
+                <div class="rig-kpi-grid">
+                  <div class="rig-kpi">
+                    <span class="rig-kicker">CLIENT LAUNCHES</span>
+                    <strong class="rig-kpi__val">6+</strong>
+                    <span class="rig-kpi__sub">End-to-End</span>
+                  </div>
+                  <div class="rig-kpi">
+                    <span class="rig-kicker">UI MODULES</span>
+                    <strong class="rig-kpi__val">25+</strong>
+                    <span class="rig-kpi__sub">Interactive</span>
+                  </div>
+                  <div class="rig-kpi is-score">
+                    <span class="rig-kicker">HANDOFF PARITY</span>
+                    <strong class="rig-kpi__val">98%</strong>
+                    <span class="rig-kpi__sub">Pixel Fidelity</span>
+                  </div>
+                </div>
+
+                <!-- Release Velocity & Active Pipeline Card -->
+                <div class="rig-chart-card">
+                  <div class="rig-chart-card__head">
+                    <span>EXPERIENCE CURVE · 2016→26</span>
+                    <span class="rig-chart-card__tag">Figma → HTML/CSS</span>
+                  </div>
+                  <div class="rig-wave">
+                    <svg viewBox="0 0 280 62" fill="none">
+                      <defs>
+                        <linearGradient id="waveFill" x1="0" y1="0" x2="0" y2="1">
+                          <stop offset="0%" stop-color="rgba(224, 86, 210, 0.36)" />
+                          <stop offset="100%" stop-color="rgba(224, 86, 210, 0)" />
+                        </linearGradient>
+                      </defs>
+                      <path
+                        d="M4 50 C 42 46, 62 24, 98 30 C 134 36, 158 14, 196 20 C 230 25, 250 9, 276 12 L 276 60 L 4 60 Z"
+                        fill="url(#waveFill)"
+                      />
+                      <path
+                        d="M4 50 C 42 46, 62 24, 98 30 C 134 36, 158 14, 196 20 C 230 25, 250 9, 276 12"
+                        stroke="#D7E2EA"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                      />
+                      <circle cx="196" cy="20" r="3.8" fill="#e056d2" />
+                      <circle cx="276" cy="12" r="3.8" fill="#5eead4" />
+                    </svg>
+                  </div>
+                </div>
+
+                <div class="rig-component-strip">
+                  <span class="rig-pill">Research</span>
+                  <span class="rig-pill">Wireframes</span>
+                  <span class="rig-pill is-accent">Design Systems</span>
+                  <span class="rig-pill">Vibe Coding</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Layer 2: Floating Tactile Product Design Satellites -->
+          <div class="rig-layer rig-layer--sat-left" aria-hidden="true">
+            <span class="sat-dot sat-dot--warm"></span>
+            <div class="sat-copy">
+              <span class="sat-kicker">CRAFT · CODE</span>
+              <strong>UI/UX &amp; Vibe Coding</strong>
+            </div>
+          </div>
+
+          <div class="rig-layer rig-layer--sat-right" aria-hidden="true">
+            <span class="sat-kicker">TOKENS · A11Y</span>
+            <div class="sat-swatches">
+              <span style="background:#D7E2EA"></span>
+              <span style="background:#B600A8"></span>
+              <span style="background:#7621B0"></span>
+              <span style="background:#BE4C00"></span>
+            </div>
+          </div>
+
+          <span class="rig-hint" aria-hidden="true">Click to explode layers</span>
+        </button>
+      </div>
+
+      <!-- Centered Designation Row -->
+      <div class="hero-bottom">
+        <p class="hero-bio" id="hero-bio-uppercase">
+          UI/UX &amp; Product Designer | Front-End Development &amp; Vibe Coding
+        </p>
+      </div>
+    </section>
+
+    <!-- ==================== UI/UX EXPERIENCE TIMELINE ==================== -->
+    <section class="section journey-section" id="experience" aria-labelledby="experience-heading">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <span class="eyebrow">01 / EXPERIENCE</span>
+            <h2 class="section-title" id="experience-heading">
+              My UI/UX <em class="serif-italic">Experience</em>
+            </h2>
+          </div>
+          <p class="section-desc">
+            From end-to-end UX strategy and AI-assisted prototyping back to launchpad motion design,
+            visual production, and brand identity.
+          </p>
+        </div>
+
+        <!-- Experience Selector Rail -->
+        <div class="journey-rail" role="tablist" aria-label="Experience timeline roles" id="journey-rail" data-reveal></div>
+
+        <!-- Active Experience Stage -->
+        <article class="journey-stage glass-card" id="journey-stage" aria-live="polite" data-reveal></article>
+      </div>
+    </section>
+
+    <!-- ==================== SELECTED CASE STUDIES ==================== -->
+    <section class="section work-section" id="work" aria-labelledby="work-heading">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <span class="eyebrow">02 / SELECTED WORK</span>
+            <h2 class="section-title" id="work-heading">
+              Product <em class="serif-italic">Case Studies</em>
+            </h2>
+          </div>
+          <p class="section-desc">
+            Deep-dives into problem framing, research synthesis, wireframe-to-UI evolution,
+            and measurable business outcomes. Click any project to open the full interactive dossier.
+          </p>
+        </div>
+
+        <div class="case-grid" id="case-grid"></div>
+      </div>
+    </section>
+
+    <!-- ==================== PROCESS (FIDELITY MACHINE) ==================== -->
+    <section class="section process-section" id="process" aria-labelledby="process-heading">
+      <div class="container">
+        <div class="section-head process-head" data-reveal>
+          <div>
+            <span class="eyebrow process-eyebrow">
+              <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+                <path d="M4 1V11M8 1V11M1 4H11M1 8H11" stroke="currentColor" stroke-width="1.2" />
+              </svg>
+              <span>03 / PROCESS</span>
+            </span>
+            <h2 class="section-title" id="process-heading">
+              From scribble to shipped, <em class="serif-italic">one card at a time.</em>
+            </h2>
+          </div>
+          <p class="section-desc">
+            Click any stage below to watch a single product component evolve from raw discovery notes
+            and paper sketches into tokenized hi-fi UI and code-backed prototypes.
+          </p>
+        </div>
+
+        <div class="fm-grid" data-reveal>
+          <!-- Left: 5-Step Interactive Accordion -->
+          <div class="fm-steps" id="fm-steps" role="tablist" aria-label="Design process stages">
+            <div class="fm-step is-active" data-step="0">
+              <button type="button" class="fm-step__head" role="tab" aria-selected="true" data-fm-go="0">
+                <span class="mono-label fm-step__num">01</span>
+                <span class="fm-step__t">Research</span>
+                <span class="fm-step__bar" aria-hidden="true"><i style="transform:scaleX(1)"></i></span>
+              </button>
+              <div class="fm-step__body">
+                <div class="fm-step__inner">
+                  <h3 class="fm-step__h">Learn before drawing</h3>
+                  <p class="fm-step__d">
+                    Stakeholder interviews, usability audits, and funnel telemetry. I cluster real user friction
+                    first—using AI to sort raw notes while checking every theme against actual quotes.
+                  </p>
+                  <div class="fm-step__tools">
+                    <span class="chip">USER INTERVIEWS</span>
+                    <span class="chip">DISCOVERY</span>
+                    <span class="chip">AI SYNTHESIS</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="fm-step" data-step="1">
+              <button type="button" class="fm-step__head" role="tab" aria-selected="false" data-fm-go="1">
+                <span class="mono-label fm-step__num">02</span>
+                <span class="fm-step__t">Sketch</span>
+                <span class="fm-step__bar" aria-hidden="true"><i></i></span>
+              </button>
+              <div class="fm-step__body">
+                <div class="fm-step__inner">
+                  <h3 class="fm-step__h">Think on paper</h3>
+                  <p class="fm-step__d">
+                    Fast, disposable explorations. I sketch flows, hierarchy, and key actions before touching
+                    pixels so the problem always stays bigger than the UI.
+                  </p>
+                  <div class="fm-step__tools">
+                    <span class="chip">PAPER</span>
+                    <span class="chip">FIGJAM</span>
+                    <span class="chip">USER FLOWS</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="fm-step" data-step="2">
+              <button type="button" class="fm-step__head" role="tab" aria-selected="false" data-fm-go="2">
+                <span class="mono-label fm-step__num">03</span>
+                <span class="fm-step__t">Wireframe</span>
+                <span class="fm-step__bar" aria-hidden="true"><i></i></span>
+              </button>
+              <div class="fm-step__body">
+                <div class="fm-step__inner">
+                  <h3 class="fm-step__h">Structure before style</h3>
+                  <p class="fm-step__d">
+                    Grey boxes, real content, and real layout constraints. Hierarchy, empty states, and spacing
+                    rules get aligned here with stakeholders and engineering before visual polish.
+                  </p>
+                  <div class="fm-step__tools">
+                    <span class="chip">FIGMA</span>
+                    <span class="chip">IA &amp; FLOWS</span>
+                    <span class="chip">EDGE STATES</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="fm-step" data-step="3">
+              <button type="button" class="fm-step__head" role="tab" aria-selected="false" data-fm-go="3">
+                <span class="mono-label fm-step__num">04</span>
+                <span class="fm-step__t">Hi-fi</span>
+                <span class="fm-step__bar" aria-hidden="true"><i></i></span>
+              </button>
+              <div class="fm-step__body">
+                <div class="fm-step__inner">
+                  <h3 class="fm-step__h">Built from the system</h3>
+                  <p class="fm-step__d">
+                    Tokenized Figma components, contrast-checked states, and crisp optical spacing so
+                    engineering teams can implement with zero ambiguity.
+                  </p>
+                  <div class="fm-step__tools">
+                    <span class="chip">FIGMA</span>
+                    <span class="chip">DESIGN TOKENS</span>
+                    <span class="chip">WCAG AA</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="fm-step" data-step="4">
+              <button type="button" class="fm-step__head" role="tab" aria-selected="false" data-fm-go="4">
+                <span class="mono-label fm-step__num">05</span>
+                <span class="fm-step__t">Prototype</span>
+                <span class="fm-step__bar" aria-hidden="true"><i></i></span>
+              </button>
+              <div class="fm-step__body">
+                <div class="fm-step__inner">
+                  <h3 class="fm-step__h">Make it move &amp; build in code</h3>
+                  <p class="fm-step__d">
+                    Purposeful micro-interactions that explain state changes—and when static click-throughs
+                    fall short, interactive prototypes built with front-end code &amp; vibe coding.
+                  </p>
+                  <div class="fm-step__tools">
+                    <span class="chip">FIGMA</span>
+                    <span class="chip">FRONT-END</span>
+                    <span class="chip">VIBE CODING</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Single Evolving UI Artifact ("Fidelity Machine") -->
+          <div class="fm" id="fm-machine" data-active-step="0">
+            <div class="fm__meta">
+              <span class="mono-label" id="fm-meta-label">V1 · RESEARCH</span>
+              <span class="mono-label fm__pct" id="fm-meta-pct">FIDELITY 10%</span>
+            </div>
+
+            <div class="fm__viewport">
+              <div class="fm__scan" id="fm-scan" aria-hidden="true"></div>
+
+              <!-- Stage 0: Research Wobble Sketch -->
+              <div class="fm__layer fm__layer--research is-visible" data-fm-layer="0">
+                <svg viewBox="0 0 400 480" fill="none" class="fm-svg">
+                  <defs>
+                    <filter id="fmWobble" x="-5%" y="-5%" width="110%" height="110%">
+                      <feTurbulence type="fractalNoise" baseFrequency="0.025" numOctaves="2" result="noise" />
+                      <feDisplacementMap in="SourceGraphic" in2="noise" scale="2.4" />
+                    </filter>
+                  </defs>
+                  <g filter="url(#fmWobble)" stroke="rgba(215, 226, 234, 0.72)" stroke-width="1.6">
+                    <rect x="24" y="20" width="352" height="440" rx="22" stroke="rgba(215, 226, 234, 0.52)" />
+                    <line x1="48" y1="54" x2="176" y2="52" stroke-width="2.2" />
+                    <rect x="284" y="40" width="66" height="24" rx="12" />
+                    <rect x="44" y="88" width="96" height="92" rx="10" />
+                    <rect x="152" y="88" width="96" height="92" rx="10" />
+                    <rect x="260" y="88" width="96" height="92" rx="10" />
+                    <line x1="58" y1="120" x2="112" y2="120" stroke-opacity="0.55" />
+                    <line x1="58" y1="138" x2="124" y2="138" stroke-opacity="0.4" />
+                    <line x1="166" y1="120" x2="222" y2="120" stroke-opacity="0.55" />
+                    <line x1="166" y1="138" x2="210" y2="138" stroke-opacity="0.4" />
+                    <line x1="274" y1="120" x2="328" y2="120" stroke-opacity="0.55" />
+                    <rect x="44" y="202" width="204" height="128" rx="12" />
+                    <circle cx="84" cy="242" r="14" />
+                    <circle cx="122" cy="242" r="14" />
+                    <circle cx="160" cy="242" r="14" />
+                    <line x1="68" y1="280" x2="214" y2="280" stroke-opacity="0.45" />
+                    <line x1="68" y1="298" x2="188" y2="298" stroke-opacity="0.35" />
+                    <rect x="262" y="202" width="94" height="58" rx="10" />
+                    <rect x="262" y="272" width="94" height="58" rx="10" />
+                    <rect x="44" y="352" width="312" height="86" rx="14" />
+                    <line x1="64" y1="400" x2="280" y2="398" stroke-opacity="0.45" />
+                    <line x1="64" y1="416" x2="220" y2="416" stroke-opacity="0.35" />
+                  </g>
+                  <text x="48" y="80" class="fm-anno">6+ client discovery sessions</text>
+                  <path d="M160 256 C 176 280, 192 296, 206 312" stroke="var(--accent)" stroke-width="1.4" />
+                  <text x="192" y="324" class="fm-anno">cluster by friction</text>
+                  <text x="64" y="382" class="fm-anno">key insight → clear hierarchy</text>
+                </svg>
+              </div>
+
+              <!-- Stage 1: Paper Sketch Layout -->
+              <div class="fm__layer fm__layer--sketch" data-fm-layer="1">
+                <svg viewBox="0 0 400 480" fill="none" class="fm-svg">
+                  <g filter="url(#fmWobble)" stroke="rgba(215, 226, 234, 0.72)" stroke-width="1.6">
+                    <rect x="24" y="20" width="352" height="440" rx="24" stroke="rgba(215, 226, 234, 0.55)" />
+                    <circle cx="64" cy="58" r="18" />
+                    <line x1="94" y1="52" x2="198" y2="52" stroke-width="2.2" />
+                    <line x1="94" y1="68" x2="160" y2="68" stroke-opacity="0.5" />
+                    <rect x="284" y="44" width="66" height="24" rx="12" />
+                    <rect x="44" y="98" width="150" height="84" rx="14" />
+                    <rect x="206" y="98" width="150" height="84" rx="14" />
+                    <line x1="60" y1="120" x2="118" y2="120" stroke-opacity="0.5" />
+                    <path d="M62 162 L92 142 L116 152 L148 134" stroke-width="2.4" />
+                    <line x1="222" y1="120" x2="292" y2="120" stroke-opacity="0.5" />
+                    <path d="M224 162 L248 144 L268 158" stroke-width="2.4" />
+                    <rect x="44" y="200" width="312" height="132" rx="14" />
+                    <path d="M64 304 C 110 296, 152 260, 202 266 C 246 272, 286 226, 336 236" stroke-width="2.2" />
+                    <line x1="48" y1="364" x2="210" y2="364" stroke-width="2" />
+                    <rect x="306" y="350" width="48" height="26" rx="13" />
+                    <rect x="44" y="396" width="312" height="44" rx="22" stroke-width="2" />
+                  </g>
+                  <text x="58" y="90" class="fm-anno">big metric first?</text>
+                  <text x="204" y="220" class="fm-anno">trend, not dense table</text>
+                  <text x="150" y="423" class="fm-anno">one primary action</text>
+                </svg>
+              </div>
+
+              <!-- Stage 2: Annotated Wireframe -->
+              <div class="fm__layer fm__layer--wire" data-fm-layer="2">
+                <div class="fm-wire">
+                  <div class="fm-wire__head">
+                    <div class="fm-wire__avatar">40</div>
+                    <div class="fm-wire__lines">
+                      <span class="fm-wire__bar" style="width:72%">Header · auto layout</span>
+                      <span class="fm-wire__bar fm-wire__bar--sm" style="width:46%">Subtitle · 12px</span>
+                    </div>
+                    <span class="fm-wire__pill">Badge</span>
+                    <span class="fm-redline" style="right:-6px;top:-10px">16</span>
+                  </div>
+
+                  <div class="fm-wire__kpis">
+                    <div class="fm-wire__box">
+                      <span>Metric A · 24px</span>
+                    </div>
+                    <div class="fm-wire__box">
+                      <span>Metric B · 24px</span>
+                    </div>
+                    <span class="fm-redline" style="left:50%;top:50%;transform:translate(-50%,-50%)">12</span>
+                  </div>
+
+                  <div class="fm-wire__chart">
+                    <svg viewBox="0 0 320 120" preserveAspectRatio="none" aria-hidden="true">
+                      <line x1="0" y1="0" x2="320" y2="120" stroke="rgba(215,226,234,0.16)" stroke-dasharray="4 4" />
+                      <line x1="320" y1="0" x2="0" y2="120" stroke="rgba(215,226,234,0.16)" stroke-dasharray="4 4" />
+                    </svg>
+                    <span>Chart · 7 days</span>
+                    <span class="fm-redline" style="right:10px;bottom:8px">24</span>
+                  </div>
+
+                  <div class="fm-wire__row">
+                    <span>Toggle row · space-between</span>
+                    <span class="fm-wire__switch"></span>
+                  </div>
+
+                  <div class="fm-wire__btn">Button / Primary · 44px</div>
+                </div>
+              </div>
+
+              <!-- Stage 3 & 4: Hi-Fi & Interactive Prototype -->
+              <div class="fm__layer fm__layer--hifi" data-fm-layer="3">
+                <div class="fm-hifi" id="fm-hifi-card">
+                  <div class="fm-hifi__head">
+                    <div class="fm-hifi__avatar">LV</div>
+                    <div class="fm-hifi__title-wrap">
+                      <strong>Launch Velocity</strong>
+                      <span>Product sprint · 4 phases</span>
+                    </div>
+                    <span class="fm-hifi__status"><i></i>Active</span>
+                  </div>
+
+                  <div class="fm-hifi__kpis">
+                    <div class="fm-hifi__tile">
+                      <span class="fm-hifi__lbl">Activation <em class="fm-hifi__delta">+4.1%</em></span>
+                      <strong class="fm-hifi__val">24.8%</strong>
+                    </div>
+                    <div class="fm-hifi__tile">
+                      <span class="fm-hifi__lbl">Screens shipped</span>
+                      <strong class="fm-hifi__val">48</strong>
+                    </div>
+                  </div>
+
+                  <div class="fm-hifi__chart">
+                    <div class="fm-hifi__chart-head">
+                      <span>Engagement · last 7 days</span>
+                      <span class="fm-hifi__peak">Peak 31%</span>
+                    </div>
+                    <div class="fm-hifi__svg-wrap">
+                      <svg viewBox="0 0 320 96" fill="none">
+                        <defs>
+                          <linearGradient id="fmChartFill" x1="0" y1="0" x2="0" y2="1">
+                            <stop offset="0%" stop-color="var(--accent)" stop-opacity="0.34" />
+                            <stop offset="100%" stop-color="var(--accent)" stop-opacity="0" />
+                          </linearGradient>
+                        </defs>
+                        <path
+                          d="M4 76 C 48 70, 74 44, 118 50 C 160 56, 198 20, 242 26 C 276 31, 296 14, 316 18 L 316 94 L 4 94 Z"
+                          fill="url(#fmChartFill)"
+                        />
+                        <path
+                          class="fm-chart-line"
+                          d="M4 76 C 48 70, 74 44, 118 50 C 160 56, 198 20, 242 26 C 276 31, 296 14, 316 18"
+                          stroke="var(--accent)"
+                          stroke-width="2.4"
+                          stroke-linecap="round"
+                        />
+                        <circle class="fm-chart-dot" cx="242" cy="26" r="4.5" fill="var(--accent)" stroke="#0c0c0c" stroke-width="2" />
+                      </svg>
+                      <div class="fm-hifi__tooltip" aria-hidden="true">31% · Fri</div>
+                    </div>
+                    <div class="fm-hifi__days" aria-hidden="true">
+                      <span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span><span>S</span>
+                    </div>
+                  </div>
+
+                  <div class="fm-hifi__toggle-row">
+                    <div>
+                      <strong>Code handoff specs</strong>
+                      <span>Auto-sync Figma tokens to CSS</span>
+                    </div>
+                    <button
+                      type="button"
+                      class="fm-switch"
+                      id="fm-proto-switch"
+                      role="switch"
+                      aria-checked="false"
+                      aria-label="Toggle code handoff specs"
+                    ></button>
+                  </div>
+
+                  <button type="button" class="btn btn--primary fm-hifi__cta" id="fm-proto-cta">
+                    <span>View prototype</span>
+                    <span aria-hidden="true">→</span>
+                  </button>
+
+                  <div class="fm-hifi__toast" id="fm-proto-toast" aria-live="polite" hidden>
+                    Synced tokens to production CSS
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT ME (PRODUCT DESIGNER) ==================== -->
+    <section class="section about-section" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <span class="eyebrow">04 / ABOUT ME</span>
+            <h2 class="section-title" id="about-heading">
+              <span id="about-title-lead">Designing intuitive products</span>
+              <em class="serif-italic" id="about-title-accent">from discovery to code.</em>
+            </h2>
+          </div>
+          <p class="section-desc" id="about-role-line">
+            UI/UX &amp; Product Designer · Front-End Development &amp; AI-Assisted Prototyping
+          </p>
+        </div>
+
+        <div class="about-layout" data-reveal>
+          <!-- Left: Portrait Placeholder, Story, Location & Languages -->
+          <article class="about-card glass-card">
+            <div class="about-profile-row">
+              <div class="about-avatar">
+                <img
+                  id="about-avatar-img"
+                  src="./assets/ashutosh-portrait.jpg"
+                  alt="Portrait of Ishwar Ashutosh Sonwani"
+                />
+              </div>
+              <div class="about-card__bio-wrap">
+                <span class="mono-label">PRODUCT DESIGNER PROFILE</span>
+                <p class="about-card__bio" id="about-bio"></p>
+              </div>
+            </div>
+
+            <dl class="about-facts" id="about-facts"></dl>
+
+            <dl class="about-metrics-row" id="hero-stats"></dl>
+          </article>
+
+          <!-- Right: Focus Areas (from Case Studies) + Categorized Skills -->
+          <div class="about-right">
+            <div class="about-focus glass-card">
+              <div class="about-block-head">
+                <span class="mono-label">FOCUS AREAS // DERIVED FROM CASE STUDIES</span>
+                <span class="mono-label" style="color:var(--accent)">CLICK TO OPEN DOSSIER</span>
+              </div>
+              <div class="focus-grid" id="about-focus-grid"></div>
+            </div>
+
+            <div class="about-skills glass-card">
+              <div class="about-block-head">
+                <span class="mono-label">CAPABILITIES &amp; TOOLKIT</span>
+              </div>
+              <div class="skills-list" id="about-skills-list"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== MINIMAL CONTACT FOOTER ==================== -->
+    <footer class="site-footer" id="contact" aria-label="Contact links and resume">
+      <div class="container">
+        <div class="footer-bar glass-card">
+          <p class="footer-bar__copy" id="footer-copy">© 2026 Ishwar Ashutosh Sonwani</p>
+
+          <div class="footer-actions">
+            <a
+              href="./assets/Ishwar_Ashutosh_Sonwani_CV.pdf"
+              download="Ishwar_Ashutosh_Sonwani_CV.pdf"
+              class="footer-action"
+              id="download-cv-link"
+            >
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              <span>Download CV</span>
+            </a>
+
+            <a
+              href="mailto:ashu.son098@gmail.com"
+              class="footer-action"
+              id="contact-email-link"
+            >
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+              </svg>
+              <span>ashu.son098@gmail.com</span>
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/ishwar-ashutosh-sonwani-3464b1102"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="footer-action footer-action--linkedin"
+              id="footer-linkedin-link"
+              aria-label="LinkedIn profile"
+            >
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- ==================== CASE STUDY DEEP-DIVE DRAWER ==================== -->
+  <div class="drawer-backdrop" id="case-drawer" hidden aria-hidden="true">
+    <div
+      class="drawer"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="drawer-title"
+      tabindex="-1"
+    >
+      <div class="drawer__progress" aria-hidden="true">
+        <div class="drawer__progress-bar" id="drawer-progress-bar"></div>
+      </div>
+      <div class="drawer__topbar">
+        <span class="mono-label" id="drawer-kicker">CASE STUDY // 01</span>
+        <button type="button" class="icon-btn" id="drawer-close" aria-label="Close case study">✕</button>
+      </div>
+      <div class="drawer__body" id="drawer-body"></div>
+    </div>
+  </div>
+
+  <!-- ==================== COMMAND PALETTE MODAL (⌘K) ==================== -->
+  <div class="cmd-backdrop" id="cmd-palette" hidden aria-hidden="true">
+    <div class="cmd-dialog" role="dialog" aria-modal="true" aria-label="Quick navigation">
+      <div class="cmd-input-wrap">
+        <span class="mono-label" aria-hidden="true">→</span>
+        <input
+          type="text"
+          id="cmd-input"
+          class="cmd-input"
+          placeholder="Jump to a section, chapter, or case study..."
+          autocomplete="off"
+        />
+        <kbd class="kbd">ESC</kbd>
+      </div>
+      <ul class="cmd-list" id="cmd-list" role="listbox"></ul>
+    </div>
+  </div>
+
+  <!-- Toast Feedback -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script defer src="./data/portfolio-data.js"></script>
+  <script defer src="./scripts/app.js"></script>
+</body>
+</html>
