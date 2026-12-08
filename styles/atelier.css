@@ -2404,9 +2404,8 @@ a {
   padding: 2rem 0 clamp(2.5rem, 5vw, 4rem);
 }
 
-.footer-subtitle {
-  display: block;
-  margin-bottom: 0.75rem;
+.footer-title {
+  margin-bottom: 1.25rem;
 }
 
 .footer-bar {
