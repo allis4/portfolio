@@ -1135,8 +1135,13 @@
         <div class="skill-group">
           <span class="mono-label skill-group__label">${escapeHtml(g.label)}</span>
           <p class="skill-group__items">${g.items
-            .map((item) => `<span>${escapeHtml(item)}</span>`)
-            .join(' <span class="skill-sep" aria-hidden="true">·</span> ')}</p>
+            .map(
+              (item, idx) =>
+                `<span class="skill-token">${escapeHtml(item)}${
+                  idx < g.items.length - 1 ? '<span class="skill-comma">,</span>' : ""
+                }</span>`
+            )
+            .join(" ")}</p>
         </div>`
       )
       .join("");

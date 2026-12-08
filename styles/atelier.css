@@ -1242,38 +1242,50 @@ a {
 
 .skills-list {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0.65rem;
-  align-items: stretch;
+  grid-template-columns: 1fr;
+  gap: 0;
   min-width: 0;
 }
 
 .skill-group {
   min-width: 0;
-  padding: 0.72rem 0.85rem;
-  border-radius: 12px;
-  border: 1px solid var(--border);
-  background: rgba(255, 255, 255, 0.025);
+  padding: 0.7rem 0;
+  border-bottom: 1px solid var(--border);
   display: grid;
-  gap: 0.34rem;
-  align-content: start;
+  grid-template-columns: 136px minmax(0, 1fr);
+  gap: 0.35rem 1rem;
+  align-items: baseline;
+}
+
+.skill-group:first-child {
+  padding-top: 0.15rem;
+}
+
+.skill-group:last-child {
+  padding-bottom: 0;
+  border-bottom: 0;
 }
 
 .skill-group__label {
   color: var(--accent);
-  font-size: 0.64rem;
+  font-size: 0.65rem;
 }
 
 .skill-group__items {
   margin: 0;
-  color: var(--ink-muted);
-  font-size: 0.8rem;
+  color: var(--ink);
+  font-size: 0.82rem;
   line-height: 1.55;
-  overflow-wrap: break-word;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.12rem 0.42rem;
 }
 
-.skill-sep {
-  margin: 0 0.28rem;
+.skill-token {
+  white-space: nowrap;
+}
+
+.skill-comma {
   color: var(--ink-dim);
 }
 
@@ -3448,11 +3460,16 @@ a {
 @media (max-width: 640px) {
   .case-grid,
   .skills-list,
+  .skill-group,
   .about-facts,
   .about-profile-row,
   .wf-board--dual,
   .wf-grid-3 {
     grid-template-columns: 1fr;
+  }
+
+  .skill-token {
+    white-space: normal;
   }
 
   .wf-grid-4 {
