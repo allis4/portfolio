@@ -2399,22 +2399,6 @@ a {
   cursor: default;
 }
 
-.fm-hifi__toast {
-  position: absolute;
-  left: 50%;
-  bottom: 4.5rem;
-  transform: translateX(-50%);
-  padding: 0.42rem 0.85rem;
-  border-radius: 999px;
-  background: #14161e;
-  border: 1px solid rgba(var(--accent-rgb), 0.55);
-  font-family: var(--font-mono);
-  font-size: 0.68rem;
-  color: var(--ink);
-  white-space: nowrap;
-  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.7);
-}
-
 /* ==================== MINIMAL CONTACT FOOTER ==================== */
 .site-footer {
   padding: 2rem 0 clamp(2.5rem, 5vw, 4rem);
