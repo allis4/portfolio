@@ -18,7 +18,7 @@ window.PORTFOLIO_DATA = {
     languages: "English, Hindi",
     resumeUrl: "./assets/Ishwar_Ashutosh_Sonwani_CV.pdf",
     heroDisplayTitle: "HI, I’M ASHUTOSH",
-    heroBioUppercase: "UI/UX & Product Designer | Front-End Development & Vibe Coding",
+    heroBioUppercase: "UI/UX & Product Designer | Front-End Development & Rapid Prototyping",
     heroHeadlineLead: "Shaping quiet,",
     heroHeadlineAccent: "high-leverage",
     heroHeadlineTail: "digital products.",
