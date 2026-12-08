@@ -26,7 +26,7 @@ window.PORTFOLIO_DATA = {
       "UI/UX and Product Designer with a Bachelor of Engineering in Computer Science & Engineering and hands-on experience in visual design, digital content production, front-end development, and software testing. Combines user-centered design principles with technical proficiency in HTML5, CSS3, Bootstrap, ASP.NET, and AI-assisted prototyping (vibe coding) to translate product requirements into intuitive, responsive digital experiences and design-to-code workflows.",
     stats: [
       { value: "6+", label: "End-to-End Client Projects" },
-      { value: "2016→26", label: "Creative & UX Evolution" },
+      { value: "2+ years", label: "of professional Experience" },
       { value: "B.E. CSE", label: "Engineering + Design Bridge" }
     ],
     socials: [
@@ -52,8 +52,7 @@ window.PORTFOLIO_DATA = {
     facts: [
       { label: "CURRENT PLACE", value: "Bilaspur, Chhattisgarh, India" },
       { label: "SPEAKS", value: "English, Hindi" },
-      { label: "EDUCATION", value: "B.E. Computer Science & Eng." },
-      { label: "UX CREDENTIAL", value: "Foundations of UX Design" }
+      { label: "EDUCATION", value: "B.E. Computer Science & Engineering" }
     ],
     focusAreas: [
       {
@@ -213,7 +212,7 @@ window.PORTFOLIO_DATA = {
     },
     {
       id: "exp-4",
-      year: "2016 — 08/2021",
+      year: "2016 — 08/2019",
       era: "Creative Foundation",
       category: "visual",
       role: "Freelance Photographer & Designer",

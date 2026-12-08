@@ -506,11 +506,13 @@ a {
   pointer-events: none;
 }
 
-/* Edge-to-Edge Uppercase Nav */
+/* Compact Centered Uppercase Nav */
 .hero-nav {
   position: relative;
   z-index: 20;
-  width: 100%;
+  width: min(50%, 640px);
+  min-width: 280px;
+  margin-inline: auto;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -1121,6 +1123,10 @@ a {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 0.65rem;
+}
+
+.about-fact:nth-child(3) {
+  grid-column: 1 / -1;
 }
 
 .about-fact {
@@ -2353,13 +2359,14 @@ a {
 }
 
 .fm-switch {
+  display: inline-block;
   position: relative;
   width: 44px;
   height: 24px;
   border-radius: 999px;
   border: 1px solid var(--border-hover);
   background: rgba(255, 255, 255, 0.1);
-  cursor: pointer;
+  pointer-events: none;
   flex-shrink: 0;
   transition: background 0.25s ease, border-color 0.25s ease;
 }
@@ -2388,6 +2395,8 @@ a {
 .fm-hifi__cta {
   width: 100%;
   padding: 0.78rem 1.2rem;
+  pointer-events: none;
+  cursor: default;
 }
 
 .fm-hifi__toast {
@@ -2409,6 +2418,11 @@ a {
 /* ==================== MINIMAL CONTACT FOOTER ==================== */
 .site-footer {
   padding: 2rem 0 clamp(2.5rem, 5vw, 4rem);
+}
+
+.footer-subtitle {
+  display: block;
+  margin-bottom: 0.75rem;
 }
 
 .footer-bar {
@@ -3520,6 +3534,10 @@ a {
 @media (max-width: 520px) {
   .hero-jack {
     padding: 1rem 1rem 1.35rem;
+  }
+
+  .hero-nav {
+    width: min(92%, 340px);
   }
 
   .hero-nav__link {

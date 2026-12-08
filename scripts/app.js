@@ -1218,10 +1218,7 @@
     const metaPct = $("#fm-meta-pct");
     const hifiCard = $("#fm-hifi-card");
     const protoSwitch = $("#fm-proto-switch");
-    const protoCta = $("#fm-proto-cta");
-    const protoToast = $("#fm-proto-toast");
     let currentStep = 0;
-    let toastTimer = null;
 
     function setStep(nextIdx, animateScan = true) {
       if (nextIdx < 0 || nextIdx >= STEP_META.length) return;
@@ -1255,7 +1252,6 @@
         hifiCard.classList.toggle("is-prototype", isProto);
         if (protoSwitch) {
           protoSwitch.classList.toggle("is-on", isProto);
-          protoSwitch.setAttribute("aria-checked", String(isProto));
         }
       }
 
@@ -1275,24 +1271,6 @@
         setStep(idx, idx !== currentStep);
       });
     });
-
-    if (protoSwitch) {
-      protoSwitch.addEventListener("click", () => {
-        const nextOn = !protoSwitch.classList.contains("is-on");
-        protoSwitch.classList.toggle("is-on", nextOn);
-        protoSwitch.setAttribute("aria-checked", String(nextOn));
-      });
-    }
-
-    if (protoCta && protoToast) {
-      protoCta.addEventListener("click", () => {
-        protoToast.hidden = false;
-        clearTimeout(toastTimer);
-        toastTimer = setTimeout(() => {
-          protoToast.hidden = true;
-        }, 2200);
-      });
-    }
 
     setStep(0, false);
   }
